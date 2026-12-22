@@ -12,6 +12,8 @@ app.get("/", (req, res) => {
 
 app.use("/api/auth", require("./routes/auth"));
 
+app.use("/api/gigs", require("./routes/gigs"));
+
 mongoose
   .connect(process.env.MONGO_URI)
   .then(() => {
